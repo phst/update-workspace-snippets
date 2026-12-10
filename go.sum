@@ -15,6 +15,8 @@ github.com/bazel-contrib/buildtools/v10 v10.1.0 h1:3oWCeWz9PgOFqU5tJvgYJhF0Fi6IR
 github.com/bazel-contrib/buildtools/v10 v10.1.0/go.mod h1:r2TrnWEmFBvbYF1T/SkhkNccU/4vX69SCp9yY6las9M=
 github.com/bazel-contrib/buildtools/v10 v10.2.0 h1:HG22nQ6qcfwV5KeRijcDK82k7hHweiqQRT4dwYWoevo=
 github.com/bazel-contrib/buildtools/v10 v10.2.0/go.mod h1:jQ4f8kMxhzCybtyL+MO3UL85evhlO+gekiVwablwqzY=
+github.com/bazel-contrib/buildtools/v10 v10.3.0 h1:91EUWvlRpspdDRUOKLCZRtH4AfomVe15BpOmtj7jRK8=
+github.com/bazel-contrib/buildtools/v10 v10.3.0/go.mod h1:ki7BUbFJMYbXhf0GDESEkLNAiF6x3ZNyJxVxHvmFz8k=
 github.com/bmatcuk/doublestar/v4 v4.0.2 h1:X0krlUVAVmtr2cRoTqR8aDMrDqnB36ht8wpWTiQ3jsA=
 github.com/bmatcuk/doublestar/v4 v4.0.2/go.mod h1:xBQ8jztBU6kakFMg+8WGxn0c6z1fTSPVIjEY1Wr7jzc=
 github.com/cloudflare/circl v1.6.3 h1:9GPOhQGF9MCYUeXyMYlqTR6a5gTrgR/fBLXvUgtVcg8=
